@@ -1,0 +1,7 @@
+build/
+cache_grp*
+__pycache__/
+*.pyc
+f1db/
+.env
+node_modules/
